@@ -3,8 +3,12 @@
     margin: 0;
 }
 
-body {
-    background-color: white;
+main {
+    width: 1120px;
+    height: auto;
+    padding: 5px 0;
+    border-bottom: 1px solid #292929;
+    background-color: #FFFDCC;
     display: flex;
     gap: 5px;
 }
@@ -12,11 +16,12 @@ body {
 .left-side {
     background-color: #050B4A;
     width: 400px;
-    height: 1600px;
+    height: 1500px;
     display: flex;
     flex-direction: column;
     padding: 50px;
     color: white;
+    margin: 10px 0 10px 10px;
 }
 
 .profile-photo {
@@ -27,7 +32,7 @@ body {
 .left-side img {
     width: 400px;
     height: auto;
-    border: 2px solid white;
+    border: 3px solid #FDC765;
     margin-bottom: 15px;
 }
 
@@ -57,41 +62,52 @@ body {
 }
 
 .right-side {
-    /*background-color: #FB99A4;*/
     width: 500px;
-    height: 1700px;
+    height: 1410px;
     padding: 50px;
+    position: relative;
+    top: 80px;
 }
 
-.identity{
+.identity {
     height: 200px;
     width: 650px;
-    background-color: #ABABAB;
+    background-color: #FDC765;
     position: relative;
     left: -102px;
-    top: 150px;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    margin-bottom: 65px;
 }
 
-
-.name{
-    padding-top: 17px;
-}
-
-.identity h1{
+.identity h1 {
     font-size: 4rem;
-    text-transform: uppercase
+    text-transform: uppercase;
     padding-top: 20px;
 }
 
-.identity p{
+.identity p {
     font-size: 2.5rem;
 }
-/*.details{
-    position: relative;
-    top: 100px;
-    text-align: left;
+
+.content{
+   margin-top: 50px; 
+}
+
+.content h2{
+    margin-bottom: px;
+}
+
+.content li{
+    list-style: none;
+    border-left: 7px solid #050B4A;
+    background-color: #FFEB9A;
+    color: black;
+    font-size: 1.1rem;
+    display: inline-block;
+    padding: 3px 5px 3px 15px;
+    margin: 2px 0;
+    border-radius: 4px;
 }
